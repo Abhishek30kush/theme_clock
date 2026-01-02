@@ -1,0 +1,70 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+    text-align: center;
+    transition: all 0.3s ease;
+    background: linear-gradient(135deg, #f5f7fa, #c3cf32);
+    color:#111;
+    min-height: 100vh;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+}
+
+.container{
+    background: rgba(255, 255, 255, 0.85);
+    padding: 40px 60px;
+    border-radius: 20px;
+    box-shadow:0 15px 35px rgba(0,0,0, 0.2);
+    backdrop-filter: blur(10px);
+    transition:all 0.3s ease;
+}
+
+h1{
+    font-size:2.5rem;
+    margin-bottom:30px;
+    text-shadow:1px 1px 3px rgba(0, 0, 0, 0.2)
+}
+
+.clock{
+    font-size:4rem;
+    font-weight:bold;
+    background:linear-gradient(90deg, #ff6a00, #ee0979);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    margin:20px 0 40px 0;
+    letter-spacing: 2px;
+    transition: all 0.3s ease;
+
+}
+
+button {
+    padding:15px 30px;
+    font-size:18px;
+    font-weight: bold;
+    border:none;
+    border-radius:50px;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color:#fff;
+    cursor:pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2)
+}
+
+button:hover{
+    transform: scale(1.1);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode{
+    background: linear-gradient(135deg, #111, #333);
+    color:#fff;
+}
+
+body.dark-mode .container{
+    background: rgba(0, 0, 0, 0.7);
+    box-shadow: 0, 15px, 25px rgba(0, 0, 0,0.6)
+}
+
+body.dark-mode button{
+    background: linear-gradient(135deg, #fc4a1a, #f7b733);
+}
